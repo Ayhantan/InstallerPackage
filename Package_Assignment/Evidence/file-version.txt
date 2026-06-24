@@ -1,0 +1,25 @@
+TODO
+============================================================
+CollectedAt    : 2026-06-25 01:27:31
+ProductName    : Chrome
+FileName       : GoogleChromeStandaloneEnterprise64.msi
+FilePath       : D:\Project\powershell\Package_Assignment\Installers\GoogleChromeStandaloneEnterprise64.msi
+FileVersion    : Not present
+ProductVersion : Not present
+
+============================================================
+CollectedAt    : 2026-06-25 01:28:39
+ProductName    : Firefox
+FileName       : Firefox Setup 140.12.0esr.msi
+FilePath       : D:\Project\powershell\Package_Assignment\Installers\Firefox Setup 140.12.0esr.msi
+FileVersion    : Not present
+ProductVersion : Not present
+
+============================================================
+CollectedAt    : 2026-06-25 01:28:44
+ProductName    : 7Zip
+FileName       : 7z2601-x64.msi
+FilePath       : D:\Project\powershell\Package_Assignment\Installers\7z2601-x64.msi
+FileVersion    : Not present
+ProductVersion : Not present
+

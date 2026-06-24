@@ -1,0 +1,13 @@
+<Configuration>
+  <Networking>Disable</Networking>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>D:\Project\powershell\Package_Assignment</HostFolder>
+      <SandboxFolder>C:\Sandbox\Package_Assignment</SandboxFolder>
+      <ReadOnly>false</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+  <LogonCommand>
+    <Command>powershell.exe -ExecutionPolicy Bypass -File C:\Sandbox\Package_Assignment\Sandbox\Run-In-Sandbox.ps1</Command>
+  </LogonCommand>
+</Configuration>

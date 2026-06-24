@@ -1,0 +1,16 @@
+Downloaded on: 2026-06-25
+
+- Product: Google Chrome Enterprise x64
+  File: GoogleChromeStandaloneEnterprise64.msi
+  Source: https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi
+  Notes: Current Windows stable version reference checked via Chromium Dash.
+
+- Product: Mozilla Firefox ESR Turkish x86
+  File: Firefox Setup 140.12.0esr.msi
+  Source: https://ftp.mozilla.org/pub/firefox/releases/140.12.0esr/win32/tr/Firefox%20Setup%20140.12.0esr.msi
+  Notes: ESR version checked via Mozilla product-details.
+
+- Product: 7-Zip MSI x64
+  File: 7z2601-x64.msi
+  Source: https://github.com/ip7z/7zip/releases/download/26.01/7z2601-x64.msi
+  Notes: Version checked via official 7-Zip download page.

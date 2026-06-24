@@ -1,0 +1,113 @@
+TODO
+============================================================
+CollectedAt                  : 2026-06-25 01:27:44
+MsiFileName                  : GoogleChromeStandaloneEnterprise64.msi
+MsiFilePath                  : D:\Project\powershell\Package_Assignment\Installers\GoogleChromeStandaloneEnterprise64.msi
+ProductName                  : Google Chrome
+ProductVersion               : 149.0.7827.197
+Manufacturer                 : Google LLC
+ProductCode                  : {FE3660E3-76E5-368B-B716-CD7B47A2CA18}
+UpgradeCode                  : {C1DFDF69-5945-32F2-A35E-EE94C99C7CF4}
+ALLUSERS                     : 1
+RemoveExistingProductsExists : Yes
+SummaryInformation.Title     : Installation Database
+SummaryInformation.Subject   : Google Chrome Installer
+SummaryInformation.Author    : Google LLC
+SummaryInformation.Keywords  : Installer
+SummaryInformation.Comments  : 149.0.7827.197 Copyright 2026 Google LLC
+SummaryInformation.Template  : x64;1033
+SummaryInformation.LastSavedBy : Not found
+SummaryInformation.Revision  : {77954D19-F28E-465F-8A65-9B2550CBA369}
+SummaryInformation.Created   : 06/23/2026 12:32:26
+SummaryInformation.LastPrinted : Not found
+SummaryInformation.LastSaved : 06/23/2026 12:32:26
+SummaryInformation.PageCount : 200
+SummaryInformation.WordCount : 2
+SummaryInformation.CharacterCount : Not found
+SummaryInformation.CreatingApp : WiX Toolset (6.0.2.0)
+SummaryInformation.Security  : 2
+
+============================================================
+CollectedAt                  : 2026-06-25 01:29:08
+MsiFileName                  : Firefox Setup 140.12.0esr.msi
+MsiFilePath                  : D:\Project\powershell\Package_Assignment\Installers\Firefox Setup 140.12.0esr.msi
+ProductName                  : Mozilla Firefox 140.12.0esr x86 tr
+ProductVersion               : 140.12.0.0
+Manufacturer                 : Mozilla
+ProductCode                  : {1294A4C5-9977-480F-9497-C0EA1E630130}
+UpgradeCode                  : {3118AB4C-B433-4FBB-B9FA-8F9CA4B5C103}
+ALLUSERS                     : 1
+RemoveExistingProductsExists : No
+SummaryInformation.Title     : Installation Database
+SummaryInformation.Subject   : Mozilla Firefox 140.12.0esr x86 tr
+SummaryInformation.Author    : Mozilla
+SummaryInformation.Keywords  : Installer
+SummaryInformation.Comments  : This installer database contains the logic and data required to install Mozilla Firefox 140.12.0esr x86 tr.
+SummaryInformation.Template  : Intel;0
+SummaryInformation.LastSavedBy : Not found
+SummaryInformation.Revision  : {135B02AE-4222-4C78-9668-AC58AFAE788B}
+SummaryInformation.Created   : 06/09/2026 22:02:52
+SummaryInformation.LastPrinted : Not found
+SummaryInformation.LastSaved : 06/09/2026 22:02:52
+SummaryInformation.PageCount : 200
+SummaryInformation.WordCount : 2
+SummaryInformation.CharacterCount : Not found
+SummaryInformation.CreatingApp : Windows Installer XML Toolset (3.14.0.8606)
+SummaryInformation.Security  : 2
+
+============================================================
+CollectedAt                  : 2026-06-25 01:29:12
+MsiFileName                  : 7z2601-x64.msi
+MsiFilePath                  : D:\Project\powershell\Package_Assignment\Installers\7z2601-x64.msi
+ProductName                  : 7-Zip 26.01 (x64 edition)
+ProductVersion               : 26.01.00.0
+Manufacturer                 : Igor Pavlov
+ProductCode                  : {23170F69-40C1-2702-2601-000001000000}
+UpgradeCode                  : {23170F69-40C1-2702-0000-000004000000}
+ALLUSERS                     : 2
+RemoveExistingProductsExists : Yes
+SummaryInformation.Title     : Installation Database
+SummaryInformation.Subject   : 7-Zip (x64 edition) Package
+SummaryInformation.Author    : Igor Pavlov
+SummaryInformation.Keywords  : Installer
+SummaryInformation.Comments  : 7-Zip (x64 edition) Package
+SummaryInformation.Template  : x64;1033
+SummaryInformation.LastSavedBy : Not found
+SummaryInformation.Revision  : {23170F69-40C1-2702-2601-000002000000}
+SummaryInformation.Created   : 04/27/2026 22:38:05
+SummaryInformation.LastPrinted : Not found
+SummaryInformation.LastSaved : 04/27/2026 22:38:05
+SummaryInformation.PageCount : 200
+SummaryInformation.WordCount : 2
+SummaryInformation.CharacterCount : Not found
+SummaryInformation.CreatingApp : Windows Installer XML v2.0.3719.0 (candle/light)
+SummaryInformation.Security  : 2
+
+============================================================
+CollectedAt                  : 2026-06-25 01:48:44
+MsiFileName                  : 7z2601-x64.msi
+MsiFilePath                  : D:\Project\powershell\Package_Assignment\Installers\7z2601-x64.msi
+ProductName                  : 7-Zip 26.01 (x64 edition)
+ProductVersion               : 26.01.00.0
+Manufacturer                 : Igor Pavlov
+ProductCode                  : {23170F69-40C1-2702-2601-000001000000}
+UpgradeCode                  : {23170F69-40C1-2702-0000-000004000000}
+ALLUSERS                     : 2
+RemoveExistingProductsExists : Yes
+SummaryInformation.Title     : Installation Database
+SummaryInformation.Subject   : 7-Zip (x64 edition) Package
+SummaryInformation.Author    : Igor Pavlov
+SummaryInformation.Keywords  : Installer
+SummaryInformation.Comments  : 7-Zip (x64 edition) Package
+SummaryInformation.Template  : x64;1033
+SummaryInformation.LastSavedBy : Not found
+SummaryInformation.Revision  : {23170F69-40C1-2702-2601-000002000000}
+SummaryInformation.Created   : 04/27/2026 22:38:05
+SummaryInformation.LastPrinted : Not found
+SummaryInformation.LastSaved : 04/27/2026 22:38:05
+SummaryInformation.PageCount : 200
+SummaryInformation.WordCount : 2
+SummaryInformation.CharacterCount : Not found
+SummaryInformation.CreatingApp : Windows Installer XML v2.0.3719.0 (candle/light)
+SummaryInformation.Security  : 2
+

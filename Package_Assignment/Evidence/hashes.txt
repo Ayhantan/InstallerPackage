@@ -1,0 +1,25 @@
+TODO
+============================================================
+CollectedAt   : 2026-06-25 01:27:31
+ProductName   : Chrome
+FileName      : GoogleChromeStandaloneEnterprise64.msi
+FilePath      : D:\Project\powershell\Package_Assignment\Installers\GoogleChromeStandaloneEnterprise64.msi
+FileSizeBytes : 154370048
+SHA256        : 18591011CFD7A531C553F8C0F28205C2469E5BF44B62E9C72AF1C7C588A508CD
+
+============================================================
+CollectedAt   : 2026-06-25 01:28:39
+ProductName   : Firefox
+FileName      : Firefox Setup 140.12.0esr.msi
+FilePath      : D:\Project\powershell\Package_Assignment\Installers\Firefox Setup 140.12.0esr.msi
+FileSizeBytes : 69115904
+SHA256        : 86ACF2F62F525EA237CB5883B7EC2B8019B8564CF2517F23AE57ADBA6662ED6E
+
+============================================================
+CollectedAt   : 2026-06-25 01:28:44
+ProductName   : 7Zip
+FileName      : 7z2601-x64.msi
+FilePath      : D:\Project\powershell\Package_Assignment\Installers\7z2601-x64.msi
+FileSizeBytes : 2002432
+SHA256        : A47EA8DCF8BC08E6DE474CAE77C828E031FA22CB528F6095DEFFFEBF11CD02F2
+
